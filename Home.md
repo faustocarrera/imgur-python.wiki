@@ -15,5 +15,5 @@ More info about the API usage [https://apidocs.imgur.com/?version=latest#intro](
 
 ## API client
 
-* [Configuration object](Config.md)
-* [Authorize](Authorize.md)
+* [Configuration object](Config)
+* [Authorize](Authorize)
