@@ -1,6 +1,3 @@
-Configuration object
-====================
-
 The API client uses a dictionary object as configuration resource.
 
 ```
