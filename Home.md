@@ -3,7 +3,7 @@ Welcome to the imgur-python wiki!
 
 The original imgurpython project is no longer supported, so, I decided to create my own python client for the [Imgur API](https://apidocs.imgur.com/?version=latest).
 
-Disclaimer: This is a work in progress
+__Disclaimer:__ This is a work in progress. In this first version, I'm not gonna implement all the API calls, only the necessary ones to interact with imgur and be able to create albums, upload images and share them on the site.
 
 ## API credentials
 
@@ -21,46 +21,24 @@ More info about the API usage [https://apidocs.imgur.com/?version=latest#intro](
     - Generate access token
 * [Account](Account)
     - Account Base
-    - Account Block Status
-    - Account Blocks
-    - Account Block Create
-    - Account Block Delete
+    - Block Status
+    - Blocks
+    - Block
+    - Unblock
 * [Image](Image)
     - Images
 
-## ToDo
+## Roadmap
 
 * Account
-    - Account Gallery Favorites
-    - Account Favorites
-    - Account Submissions
-    - Account Available Avatars (Un-authed / Authed)
-    - Account Avatar (Authed)
-    - Account Settings
+    - Favorites
+    - Submissions
+    - Available Avatars (Authed)
+    - Avatar (Authed)
+    - Settings
     - Change Account Settings
-    - Account Gallery Profile
-    - Verify User's E-mail
-    - Send Verification E-mail
-    - Albums (Un-Authed / Authed)
-    - Album
-    - Album IDs (Un-Authed / Authed)
-    - Album Count (Un-Authed / Authed)
-    - Album Deletion
-    - Comments
-    - Comment
-    - Comment IDs
-    - Comment Count
-    - Comment Deletion
-    - Images
-    - Image
-    - Image IDs
-    - Image Count
-    - Image Deletion
-    - Replies
-    - Follow Tag
-    - Unfollow tag
-    - Account Delete (me)
 * Comment
+    - Comments [account]
     - Comment
     - Comment Creation
     - Comment Deletion
@@ -69,25 +47,26 @@ More info about the API usage [https://apidocs.imgur.com/?version=latest#intro](
     - Vote
     - Report
 * Album
+	- Albums (Authed) [account]
     - Album
     - Album Images
-    - Album Image
-    - Album Creation (Un-Authed / Authed)
-    - Update Album (Un-Authed / Authed)
-    - Album Deletion (Un-Authed)
+    - Album Creation (Authed)
+    - Update Album (Authed)
     - Album Deletion (Authed)
     - Favorite Album
-    - Set Album Images (Un-Authed)
-    - Set Album Images (Authed)
-    - Add Images to an Album (Un-Authed)
     - Add Images to an Album (Authed)
-    - Remove Images from an Album (Un-Authed)
     - Remove Images from an Album (Authed)
 * Image
+    - Images [account]
     - Image
     - Image Upload
-    - Image Deletion (Un-Authed)
     - Image Deletion (Authed)
-    - Update Image Information (Un-Authed)
     - Update Image Information (Authed)
     - Favorite an Image
+* Gallery
+	- Gallery Tags
+	- Gallery Tag Info 
+    - Follow Tag [account]
+    - Unfollow tag [account]
+    - Share with Community (Image)
+    - Share with Community (Album)
