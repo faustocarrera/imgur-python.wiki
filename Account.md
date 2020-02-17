@@ -17,7 +17,7 @@ user_info = imgur.account_base(username)
 print(user_info)
 ```
 
-## Account block status
+## Block status
 
 Determine if the user making the request has blocked a username.
 
@@ -30,7 +30,7 @@ block_info = imgur.block_status(username)
 print(block_info)
 ```
 
-## Account blocks
+## Blocked accounts
 
 List all accounts being blocked.
 
@@ -42,7 +42,7 @@ block_info = imgur.blocks()
 print(block_info)
 ```
 
-## Block
+## Block user
 
 Block a user
 
@@ -54,7 +54,7 @@ block_info = imgur.block(username)
 print(block_info)
 ```
 
-## Unblock
+## Unblock user
 
 Unblock a user
 
