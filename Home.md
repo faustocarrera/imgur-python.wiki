@@ -67,6 +67,7 @@ More info about the API usage [https://apidocs.imgur.com/?version=latest#intro](
     - Reply Creation
     - Vote
     - Report
+* Album
     - Album
     - Album Images
     - Album Image
