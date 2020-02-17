@@ -17,19 +17,21 @@ More info about the API usage [https://apidocs.imgur.com/?version=latest#intro](
 
 * [Configuration object](Config)
 * [Authorize](Authorize)
+* [Account](Account)
 
 ## Implemented methods
 
 * Auth
     - Get authorize URL
     - Generate access token
-
-## ToDo
-
 * Account
     - Account Base
     - Account Block Status
     - Account Blocks
+
+## ToDo
+
+* Account
     - Account Block Create
     - Account Block Delete
     - Account Images

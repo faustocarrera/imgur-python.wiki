@@ -1,3 +1,6 @@
+ * [Authorization](#authorization)
+ * [Refresh Tokens](#refresh-tokens)
+
 ## Authorization
 
 To access a user's account, the user must first authorize your application so that you can get an access token. Requesting an access token is fairly straightforward: the authorized method will generate the URL for you, you just have to point a browser to the URL. If you configured a callback URL during the API setup, you have an endpoint to save the user data, otherwise you have to copy/paste/parse the generated URL by hand.
