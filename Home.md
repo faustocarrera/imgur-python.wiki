@@ -25,11 +25,12 @@ More info about the API usage [https://apidocs.imgur.com/?version=latest#intro](
     - Account Blocks
     - Account Block Create
     - Account Block Delete
+* [Image](Image)
+    - Images
 
 ## ToDo
 
 * Account
-    - Account Images
     - Account Gallery Favorites
     - Account Favorites
     - Account Submissions
@@ -82,28 +83,6 @@ More info about the API usage [https://apidocs.imgur.com/?version=latest#intro](
     - Add Images to an Album (Authed)
     - Remove Images from an Album (Un-Authed)
     - Remove Images from an Album (Authed)
-* Gallery
-    - Gallery
-    - Subreddit Galleries
-    - Subreddit Image
-    - Gallery Tag
-    - Gallery Tags
-    - Gallery Tag Info
-    - Gallery Item Tags
-    - Update Gallery Item Tags
-    - Gallery Search
-    - Random Gallery Images
-    - Share with Community (Image)
-    - Share with Community (Album)
-    - Remove from Gallery
-    - Gallery Album
-    - Gallery Image
-    - Album / Image Reporting
-    - Album / Image Votes
-    - Album / Image Voting
-    - Album / Image Comments
-    - Album / Image Comment
-    - Album / Image Comment Creation
 * Image
     - Image
     - Image Upload
