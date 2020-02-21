@@ -29,14 +29,13 @@ More info about the API usage [https://apidocs.imgur.com/?version=latest#intro](
     - Submissions
     - Available Avatars (Authed)
     - Avatar (Authed)
+    - Settings
+    - Change Account Settings
 * [Image](Image)
     - Images
 
 ## Roadmap
 
-* Account
-    - Settings
-    - Change Account Settings
 * Comment
     - Comments [account]
     - Comment

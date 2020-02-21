@@ -7,6 +7,8 @@
 * [Submissions](#submissions)
 * [Avatars](#avatars)
 * [Avatar](#avatar)
+* [Settings](#settings)
+* [Save settings](#save-settings)
 
 ## Account base
 
@@ -99,6 +101,8 @@ print(submissions)
 
 ## Avatars
 
+Get the list of available avatars for the current account
+
 ```
 from imgur import Imgur
 
@@ -109,10 +113,47 @@ print(avatars)
 
 ## Avatar
 
+Get the current account's avatar URL and avatar name.
+
 ```
 from imgur import Imgur
 
 imgur = Imgur({'client_id': 'cf8c57ca8......'})
 avatar = imgur.avatar()
 print(avatar)
+```
+
+## Settings
+
+Returns the account settings.
+
+```
+from imgur import Imgur
+
+imgur = Imgur({'client_id': 'cf8c57ca8......'})
+settings = imgur.settings()
+print(settings)
+```
+
+## Save Settings
+
+Updates the account settings for a given user. It's the same method as settings, but if you pass the settings object, it will update the account data. All the parameters are optional.
+
+```
+from imgur import Imgur
+
+settings_data = {
+    'bio': 'The biography of the user, is displayed in the gallery profile page',
+    'public_images': 'Set the users images to private or public by default',
+    'messaging_enabled': 'true or false - Allows the user to enable / disable private messages',
+    'album_privacy': 'public, hidden or secret - Sets the default privacy level of albums the users creates',
+    'accepted_gallery_terms': 'true or false - The user agreement to the Imgur Gallery terms',
+    'username': 'A valid Imgur username (between 4 and 63 alphanumeric characters',
+    'show_mature': 'true or false - Toggle display of mature images in gallery list endpoints',
+    'newsletter_subscribed': 'true or false - Toggle subscription to email newsletter',
+}
+
+imgur = Imgur({'client_id': 'cf8c57ca8......'})
+settings = imgur.settings(settings_data)
+print(settings)
 ```
