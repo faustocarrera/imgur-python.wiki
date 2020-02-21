@@ -31,13 +31,14 @@ More info about the API usage [https://apidocs.imgur.com/?version=latest#intro](
     - Avatar (Authed)
     - Settings
     - Change Account Settings
+* [Comment](Comment)
+    - Comments
 * [Image](Image)
     - Images
 
 ## Roadmap
 
 * Comment
-    - Comments [account]
     - Comment
     - Comment Creation
     - Comment Deletion
