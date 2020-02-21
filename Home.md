@@ -27,14 +27,14 @@ More info about the API usage [https://apidocs.imgur.com/?version=latest#intro](
     - Unblock
     - Favorites
     - Submissions
+    - Available Avatars (Authed)
+    - Avatar (Authed)
 * [Image](Image)
     - Images
 
 ## Roadmap
 
 * Account
-    - Available Avatars (Authed)
-    - Avatar (Authed)
     - Settings
     - Change Account Settings
 * Comment

@@ -3,6 +3,10 @@
 * [Blocked accounts](#blocked-accounts)
 * [Block user](#block-user)
 * [Unblock user](#unblock-user)
+* [Favorites](#favorites)
+* [Submissions](#submissions)
+* [Avatars](#avatars)
+* [Avatar](#avatar)
 
 ## Account base
 
@@ -91,4 +95,24 @@ imgur = Imgur({'client_id': 'cf8c57ca8......'})
 page = 0
 submissions = imgur.favorites(username, page)
 print(submissions)
+```
+
+## Avatars
+
+```
+from imgur import Imgur
+
+imgur = Imgur({'client_id': 'cf8c57ca8......'})
+avatars = imgur.avatars()
+print(avatars)
+```
+
+## Avatar
+
+```
+from imgur import Imgur
+
+imgur = Imgur({'client_id': 'cf8c57ca8......'})
+avatar = imgur.avatar()
+print(avatar)
 ```
