@@ -65,3 +65,30 @@ imgur = Imgur({'client_id': 'cf8c57ca8......'})
 block_info = imgur.unblock(username)
 print(block_info)
 ```
+
+## Favorites
+
+Returns the users favorited images, only accessible if you're logged in as the user.
+
+```
+from imgur import Imgur
+
+imgur = Imgur({'client_id': 'cf8c57ca8......'})
+page = 0
+sort = 'newest'
+favorites = imgur.favorites(page, sort)
+print(favorites)
+```
+
+## Submissions
+
+Return the images a user has submitted to the gallery.
+
+```
+from imgur import Imgur
+
+imgur = Imgur({'client_id': 'cf8c57ca8......'})
+page = 0
+submissions = imgur.favorites(username, page)
+print(submissions)
+```
