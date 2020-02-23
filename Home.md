@@ -33,15 +33,15 @@ More info about the API usage [https://apidocs.imgur.com/?version=latest#intro](
     - Change Account Settings
 * [Comment](Comment)
     - Comments
+    - Comment
+    - Comment Creation
+    - Comment Deletion
 * [Image](Image)
     - Images
 
 ## Roadmap
 
 * Comment
-    - Comment
-    - Comment Creation
-    - Comment Deletion
     - Replies
     - Reply Creation
     - Vote

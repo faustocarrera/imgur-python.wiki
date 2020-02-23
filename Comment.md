@@ -1,4 +1,9 @@
 * [Comments](#comments)
+* [Comment](#comment)
+* [Comment and reply creation](#comment-and-reply-creation)
+* [Comment deletion](#comment-deletion)
+* [Comment vote](#comment-vote)
+* [Comment report](#comment-report)
 
 # Comments
 
@@ -11,4 +16,85 @@ username = 'someImgurUserName'
 imgur = Imgur({'client_id': 'cf8c57ca8......'})
 comments = imgur.comments(username)
 print(comments)
+```
+
+# Comment
+
+Get information about a specific comment.
+
+```
+from imgur import Imgur
+
+comment_id = 'someImgurCommentId'
+imgur = Imgur({'client_id': 'cf8c57ca8......'})
+comment = imgur.comment_get(comment_id)
+print(comment)
+```
+
+# Comment and reply creation
+
+Creates a new comment, returns the ID of the comment. You could provide the ID of the parent comment, this is an alternative method to create a reply. The API provides another method, `Reply Creation`, it works a little bit different, but at the end, it's the same result.
+
+| Key       | Required | Description                                                                    |
+|-----------+----------+--------------------------------------------------------------------------------|
+| image_id  | required | The ID of the image or album in the gallery that you wish to comment on        |
+| comment   | required | The comment text, this is what will be displayed                               |
+| parent_id | optional | The ID of the parent comment, this is an alternative method to create a reply. |
+
+```
+from imgur import Imgur
+
+comment_id = 'someImgurCommentId'
+comment = 'Some interesting comment about the post'
+parent_id = None
+imgur = Imgur({'client_id': 'cf8c57ca8......'})
+comment = imgur.comment_post(image_id, comment, parent_id)
+print(comment)
+```
+
+# Comment deletion
+
+Delete a comment by the given id.
+
+```
+from imgur import Imgur
+
+comment_id = 'someImgurCommentId'
+imgur = Imgur({'client_id': 'cf8c57ca8......'})
+comment = imgur.comment_delete(comment_id)
+print(comment)
+```
+
+# Comment vote
+
+Vote on a comment. The vote parameter can only be set as up, down or veto.
+
+```
+from imgur import Imgur
+
+comment_id = 'someImgurCommentId'
+imgur = Imgur({'client_id': 'cf8c57ca8......'})
+comment = imgur.comment_vote(comment_id, 'up')
+print(comment)
+```
+
+# Comment report
+
+Report a comment for being inappropriate.
+
+| Value | Description                         |
+|-------+-------------------------------------|
+| 1     | Doesn't belong on Imgur             |
+| 2     | Spam                                |
+| 3     | Abusive                             |
+| 4     | Mature content not marked as mature |
+| 5     | Pornography                         |
+
+```
+from imgur import Imgur
+
+comment_id = 'someImgurCommentId'
+imgur = Imgur({'client_id': 'cf8c57ca8......'})
+comment = imgur.comment_report(comment_id, 2)
+print(comment)
 ```
