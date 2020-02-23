@@ -83,7 +83,7 @@ print(comment)
 Report a comment for being inappropriate.
 
 | Value | Description                         |
-|-------+-------------------------------------|
+|-------|-------------------------------------|
 | 1     | Doesn't belong on Imgur             |
 | 2     | Spam                                |
 | 3     | Abusive                             |
