@@ -36,7 +36,7 @@ print(comment)
 Creates a new comment, returns the ID of the comment. You could provide the ID of the parent comment, this is an alternative method to create a reply. The API provides another method, `Reply Creation`, it works a little bit different, but at the end, it's the same result.
 
 | Key       | Required | Description                                                                    |
-|-----------+----------+--------------------------------------------------------------------------------|
+|-----------|----------|--------------------------------------------------------------------------------|
 | image_id  | required | The ID of the image or album in the gallery that you wish to comment on        |
 | comment   | required | The comment text, this is what will be displayed                               |
 | parent_id | optional | The ID of the parent comment, this is an alternative method to create a reply. |
