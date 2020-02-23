@@ -44,7 +44,7 @@ Creates a new comment, returns the ID of the comment. You could provide the ID o
 ```
 from imgur import Imgur
 
-comment_id = 'someImgurCommentId'
+image_id = 'someImgurAlbumId'
 comment = 'Some interesting comment about the post'
 parent_id = None
 imgur = Imgur({'client_id': 'cf8c57ca8......'})
