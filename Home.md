@@ -36,16 +36,13 @@ More info about the API usage [https://apidocs.imgur.com/?version=latest#intro](
     - Comment
     - Comment Creation
     - Comment Deletion
+    - Vote
+    - Report
 * [Image](Image)
     - Images
 
 ## Roadmap
 
-* Comment
-    - Replies
-    - Reply Creation
-    - Vote
-    - Report
 * Album
 	- Albums (Authed) [account]
     - Album
