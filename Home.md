@@ -38,15 +38,16 @@ More info about the API usage [https://apidocs.imgur.com/?version=latest#intro](
     - Comment Deletion
     - Vote
     - Report
+* [Album](Album)
+	- Albums (Authed)
+    - Album
+    - Album Images
 * [Image](Image)
     - Images
 
 ## Roadmap
 
 * Album
-	- Albums (Authed) [account]
-    - Album
-    - Album Images
     - Album Creation (Authed)
     - Update Album (Authed)
     - Album Deletion (Authed)
