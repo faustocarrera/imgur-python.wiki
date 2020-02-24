@@ -52,7 +52,7 @@ Create a new album. The privacy level of the album could be public, hidden or se
 ```
 from imgur import Imgur
 
-images = ['g38lQAb', 'flF3tuE', 'DZhTxTf', 'qmjQAHV']
+images = []
 title = 'Album title'
 description = 'Album description'
 privacy = 'hidden'
