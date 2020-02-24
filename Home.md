@@ -42,15 +42,15 @@ More info about the API usage [https://apidocs.imgur.com/?version=latest#intro](
 	- Albums (Authed)
     - Album
     - Album Images
+    - Album Creation (Authed)
+    - Update Album (Authed)
+    - Album Deletion (Authed)
 * [Image](Image)
     - Images
 
 ## Roadmap
 
 * Album
-    - Album Creation (Authed)
-    - Update Album (Authed)
-    - Album Deletion (Authed)
     - Favorite Album
     - Add Images to an Album (Authed)
     - Remove Images from an Album (Authed)

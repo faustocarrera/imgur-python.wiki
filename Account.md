@@ -154,6 +154,6 @@ settings_data = {
 }
 
 imgur = Imgur({'client_id': 'cf8c57ca8......'})
-settings = imgur.settings(settings_data)
-print(settings)
+response = imgur.settings(settings_data)
+print(response)
 ```

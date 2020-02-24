@@ -48,8 +48,8 @@ image_id = 'someImgurAlbumId'
 comment = 'Some interesting comment about the post'
 parent_id = None
 imgur = Imgur({'client_id': 'cf8c57ca8......'})
-comment = imgur.comment_post(image_id, comment, parent_id)
-print(comment)
+response = imgur.comment_post(image_id, comment, parent_id)
+print(response)
 ```
 
 # Comment deletion
@@ -61,8 +61,8 @@ from imgur import Imgur
 
 comment_id = 'someImgurCommentId'
 imgur = Imgur({'client_id': 'cf8c57ca8......'})
-comment = imgur.comment_delete(comment_id)
-print(comment)
+response = imgur.comment_delete(comment_id)
+print(response)
 ```
 
 # Comment vote
@@ -74,8 +74,8 @@ from imgur import Imgur
 
 comment_id = 'someImgurCommentId'
 imgur = Imgur({'client_id': 'cf8c57ca8......'})
-comment = imgur.comment_vote(comment_id, 'up')
-print(comment)
+response = imgur.comment_vote(comment_id, 'up')
+print(response)
 ```
 
 # Comment report
@@ -95,6 +95,6 @@ from imgur import Imgur
 
 comment_id = 'someImgurCommentId'
 imgur = Imgur({'client_id': 'cf8c57ca8......'})
-comment = imgur.comment_report(comment_id, 2)
-print(comment)
+response = imgur.comment_report(comment_id, 2)
+print(response)
 ```
