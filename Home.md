@@ -53,7 +53,6 @@ More info about the API usage [https://apidocs.imgur.com/?version=latest#intro](
 ## Roadmap
 
 * Image
-    - Images [account]
     - Image
     - Image Upload
     - Image Deletion (Authed)
