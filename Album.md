@@ -39,7 +39,7 @@ Get information about an image in an album.
 ```
 from imgur import Imgur
 
-album_id = 'someImgurUserName'
+album_id = 'SomeAlbumHash'
 imgur = Imgur({'client_id': 'cf8c57ca8......'})
 images = imgur.album_images(album_id)
 print(images)
@@ -48,6 +48,13 @@ print(images)
 ## Album create
 
 Create a new album. The privacy level of the album could be public, hidden or secret.
+
+| Key         | Required | Description                                                                 |
+|-------------|----------|-----------------------------------------------------------------------------|
+| ids[]       | optional | The image ids that you want to be included in the album.                    |
+| title       | optional | The title of the album                                                      |
+| description | optional | The description of the album                                                |
+| privacy     | optional | Sets the privacy level of the album. Values are : public, hidden or secret. |
 
 ```
 from imgur import Imgur
@@ -65,17 +72,19 @@ print(response)
 ## Album update
 
 Update the information of an album. The privacy level of the album could be public, hidden or secret.
+The update will replace all the previous images.
 
 ```
 from imgur import Imgur
 
+album_id = 'SomeAlbumId'
 images = ['g38lQAb', 'flF3tuE', 'DZhTxTf', 'qmjQAHV']
 title = 'Album edited title'
 description = 'Album edited description'
 privacy = 'hidden'
 
 imgur = Imgur({'client_id': 'cf8c57ca8......'})
-response = imgur.album_update(images, title, description, privacy)
+response = imgur.album_update(album_id, images, title, description, privacy)
 print(response)
 ```
 

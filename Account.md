@@ -150,7 +150,7 @@ settings_data = {
     'accepted_gallery_terms': 'true or false - The user agreement to the Imgur Gallery terms',
     'username': 'A valid Imgur username (between 4 and 63 alphanumeric characters',
     'show_mature': 'true or false - Toggle display of mature images in gallery list endpoints',
-    'newsletter_subscribed': 'true or false - Toggle subscription to email newsletter',
+    'newsletter_subscribed': 'true or false - Toggle subscription to email newsletter'
 }
 
 imgur = Imgur({'client_id': 'cf8c57ca8......'})
