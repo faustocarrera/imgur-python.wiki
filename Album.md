@@ -97,7 +97,7 @@ Delete an album with a given deletehash.
 ```
 from imgur import Imgur
 
-delete_hash = 'someDeleteHash'
+delete_hash = 'someAlbumDeleteHash'
 imgur = Imgur({'client_id': 'cf8c57ca8......'})
 response = imgur.album_delete(delete_hash)
 print(response)
@@ -125,10 +125,10 @@ Remove the marked images from an album.
 ```
 from imgur import Imgur
 
-album_id = 'SomeAlbumId'
+delete_hash = 'SomeAlbumDeleteHash'
 images = ['DZhTxTf', 'qmjQAHV']
 
 imgur = Imgur({'client_id': 'cf8c57ca8......'})
-response = imgur.album_remove(album_id, images)
+response = imgur.album_remove(delete_hash, images)
 print(response)
 ```
