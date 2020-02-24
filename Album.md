@@ -47,45 +47,35 @@ print(images)
 
 ## Album create
 
-Create a new album.
+Create a new album. The privacy level of the album could be public, hidden or secret.
 
 ```
 from imgur import Imgur
 
-data = {
-    'ids[]': 'The image ids that you want to be included in the album.',
-    'deletehashes[]': 'The deletehashes of the images that you want to be included in the album.',
-    'title': 'The title of the album',
-    'description': 'The description of the album',
-    'privacy': 'Sets the privacy level of the album. Values are : public | hidden | secret. Defaults to user's privacy settings for logged in users.',
-    'layout': 'deprecated) Sets the layout to display the album. Values are : blog | grid | horizontal | vertical',
-    'cover': 'The ID of an image that you want to be the cover of the album'
-}
+images = ['g38lQAb', 'flF3tuE', 'DZhTxTf', 'qmjQAHV']
+title = 'Album title'
+description = 'Album description'
+privacy = 'hidden'
 
 imgur = Imgur({'client_id': 'cf8c57ca8......'})
-response = imgur.album_create(data)
+response = imgur.album_create(images, title, description, privacy)
 print(response)
 ```
 
 ## Album update
 
-Update the information of an album.
+Update the information of an album. The privacy level of the album could be public, hidden or secret.
 
 ```
 from imgur import Imgur
 
-data = {
-    'ids[]': 'The image ids that you want to be included in the album.',
-    'deletehashes[]': 'The deletehashes of the images that you want to be included in the album.',
-    'title': 'The title of the album',
-    'description': 'The description of the album',
-    'privacy': 'Sets the privacy level of the album. Values are : public | hidden | secret. Defaults to user's privacy settings for logged in users.',
-    'layout': 'deprecated) Sets the layout to display the album. Values are : blog | grid | horizontal | vertical',
-    'cover': 'The ID of an image that you want to be the cover of the album'
-}
+images = ['g38lQAb', 'flF3tuE', 'DZhTxTf', 'qmjQAHV']
+title = 'Album edited title'
+description = 'Album edited description'
+privacy = 'hidden'
 
 imgur = Imgur({'client_id': 'cf8c57ca8......'})
-response = imgur.album_update(data)
+response = imgur.album_update(images, title, description, privacy)
 print(response)
 ```
 
