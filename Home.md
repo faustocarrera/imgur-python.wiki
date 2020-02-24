@@ -45,26 +45,21 @@ More info about the API usage [https://apidocs.imgur.com/?version=latest#intro](
     - Album Creation (Authed)
     - Update Album (Authed)
     - Album Deletion (Authed)
+    - Add Images to an Album (Authed)
+    - Remove Images from an Album (Authed)
 * [Image](Image)
     - Images
 
 ## Roadmap
 
-* Album
-    - Favorite Album
-    - Add Images to an Album (Authed)
-    - Remove Images from an Album (Authed)
 * Image
     - Images [account]
     - Image
     - Image Upload
     - Image Deletion (Authed)
     - Update Image Information (Authed)
-    - Favorite an Image
 * Gallery
 	- Gallery Tags
 	- Gallery Tag Info 
-    - Follow Tag [account]
-    - Unfollow tag [account]
     - Share with Community (Image)
     - Share with Community (Album)

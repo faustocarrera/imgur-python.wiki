@@ -4,6 +4,8 @@
 * [Album Create](#album-create)
 * [Album update](#album-update)
 * [Album Delete](#album-delete)
+* [Add images](#add-images)
+* [Remove images](#remove-images)
 
 ## Albums
 
@@ -98,5 +100,35 @@ from imgur import Imgur
 delete_hash = 'someDeleteHash'
 imgur = Imgur({'client_id': 'cf8c57ca8......'})
 response = imgur.album_delete(delete_hash)
+print(response)
+```
+
+## Add images
+
+Adds the marked images to an album.
+
+```
+from imgur import Imgur
+
+album_id = 'SomeAlbumId'
+images = ['g38lQAb', 'flF3tuE', 'DZhTxTf', 'qmjQAHV']
+
+imgur = Imgur({'client_id': 'cf8c57ca8......'})
+response = imgur.album_add(album_id, images)
+print(response)
+```
+
+## Remove images
+
+Remove the marked images from an album.
+
+```
+from imgur import Imgur
+
+album_id = 'SomeAlbumId'
+images = ['DZhTxTf', 'qmjQAHV']
+
+imgur = Imgur({'client_id': 'cf8c57ca8......'})
+response = imgur.album_remove(album_id, images)
 print(response)
 ```
