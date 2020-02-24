@@ -31,6 +31,8 @@ print(album)
 
 ## Album Images
 
+Get information about an image in an album.
+
 ```
 from imgur import Imgur
 
