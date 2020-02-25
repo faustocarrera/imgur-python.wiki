@@ -1,6 +1,8 @@
 * [Images](#images)
 * [Image](#image)
 * [Image upload](#image-upload)
+* [Image update](#image-update)
+* [Image delete](#image-delete)
 
 ## Images
 
@@ -49,9 +51,39 @@ file = path.realpath('./images/untitled.png')
 title = 'Untitled'
 description = 'Image description'
 album = None
-disable_audio = None
+disable_audio = 0
 
 imgur = Imgur({'client_id': 'cf8c57ca8......'})
 response = imgur.image_upload(file, title, description, album, disable_audio)
+print(response)
+```
+
+## Image update
+
+Updates the title or description of an image.
+
+```
+from imgur import Imgur
+
+image_id = 'someImgurImageId'
+title = 'Untitled'
+description = 'Image description'
+
+imgur = Imgur({'client_id': 'cf8c57ca8......'})
+response = imgur.image_update(image_id, title, description)
+print(response)
+```
+
+## Image delete
+
+Deletes an image.
+
+```
+from imgur import Imgur
+
+delete_hash = 'someImgurImageDeleteHash'
+
+imgur = Imgur({'client_id': 'cf8c57ca8......'})
+response = imgur.image_delete(delete_hash)
 print(response)
 ```

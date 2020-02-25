@@ -51,12 +51,11 @@ More info about the API usage [https://apidocs.imgur.com/?version=latest#intro](
     - Images
     - Image
     - Image Upload
+    - Image Deletion (Authed)
+    - Update Image Information (Authed)
 
 ## Roadmap
 
-* Image
-    - Image Deletion (Authed)
-    - Update Image Information (Authed)
 * Gallery
 	- Gallery Tags
 	- Gallery Tag Info 
