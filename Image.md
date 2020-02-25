@@ -81,9 +81,9 @@ Deletes an image.
 ```
 from imgur import Imgur
 
-delete_hash = 'someImgurImageDeleteHash'
+image_id = 'someImgurImageId'
 
 imgur = Imgur({'client_id': 'cf8c57ca8......'})
-response = imgur.image_delete(delete_hash)
+response = imgur.image_delete(image_id)
 print(response)
 ```
