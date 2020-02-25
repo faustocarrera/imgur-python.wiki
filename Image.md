@@ -1,5 +1,6 @@
 * [Images](#images)
 * [Image](#image)
+* [Image upload](#image-upload)
 
 ## Images
 
@@ -24,6 +25,33 @@ from imgur import Imgur
 
 image_id = 'someImgurImageId'
 imgur = Imgur({'client_id': 'cf8c57ca8......'})
-images = imgur.image(image_id)
-print(images)
+image = imgur.image(image_id)
+print(image)
+```
+
+## Image upload
+
+Upload a new image or video.
+
+| Key           | Description                                           |
+|---------------|-------------------------------------------------------|
+| file          | The path of the image, video, or the URL.             |
+| title         | The title of the image.                               |
+| description   | description of the image.                             |
+| album         | The id of the album you want to add the image.        |
+| disable_audio | Remove the audio track of the video.                  |
+
+```
+from os import path
+from imgur import Imgur
+
+file = path.realpath('./images/untitled.png')
+title = 'Untitled'
+description = 'Image description'
+album = None
+disable_audio = None
+
+imgur = Imgur({'client_id': 'cf8c57ca8......'})
+response = imgur.image_upload(file, title, description, album, disable_audio)
+print(response)
 ```

@@ -49,12 +49,12 @@ More info about the API usage [https://apidocs.imgur.com/?version=latest#intro](
     - Remove Images from an Album (Authed)
 * [Image](Image)
     - Images
+    - Image
+    - Image Upload
 
 ## Roadmap
 
 * Image
-    - Image
-    - Image Upload
     - Image Deletion (Authed)
     - Update Image Information (Authed)
 * Gallery
