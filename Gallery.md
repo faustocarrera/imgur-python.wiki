@@ -73,6 +73,6 @@ from imgur import Imgur
 gallery_id = 'someImgurGalleryHash'
 
 imgur = Imgur({'client_id': 'cf8c57ca8......'})
-response = imgur.gallery_delete(gallery_id)
+response = imgur.gallery_remove(gallery_id)
 print(response)
 ```
