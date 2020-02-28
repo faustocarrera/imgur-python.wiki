@@ -53,11 +53,9 @@ More info about the API usage [https://apidocs.imgur.com/?version=latest#intro](
     - Image Upload
     - Image Deletion (Authed)
     - Update Image Information (Authed)
-
-## Roadmap
-
-* Gallery
+* [Gallery](Gallery)
 	- Gallery Tags
 	- Gallery Tag Info 
     - Share with Community (Image)
     - Share with Community (Album)
+    - Remove from Gallery
