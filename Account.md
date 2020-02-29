@@ -15,7 +15,7 @@
 Request standard user information. If you need the username for the account that is logged in, it is returned in the request for an access token.
 
 ```
-from imgur import Imgur
+from imgur_python import Imgur
 
 username = 'someImgurUserName'
 imgur = Imgur({'client_id': 'cf8c57ca8......'})
@@ -28,7 +28,7 @@ print(user_info)
 Determine if the user making the request has blocked a username.
 
 ```
-from imgur import Imgur
+from imgur_python import Imgur
 
 username = 'someImgurUserName'
 imgur = Imgur({'client_id': 'cf8c57ca8......'})
@@ -41,7 +41,7 @@ print(block_info)
 List all accounts being blocked.
 
 ```
-from imgur import Imgur
+from imgur_python import Imgur
 
 imgur = Imgur({'client_id': 'cf8c57ca8......'})
 block_info = imgur.blocks()
@@ -53,7 +53,7 @@ print(block_info)
 Block a user
 
 ```
-from imgur import Imgur
+from imgur_python import Imgur
 
 imgur = Imgur({'client_id': 'cf8c57ca8......'})
 block_info = imgur.block(username)
@@ -65,7 +65,7 @@ print(block_info)
 Unblock a user
 
 ```
-from imgur import Imgur
+from imgur_python import Imgur
 
 imgur = Imgur({'client_id': 'cf8c57ca8......'})
 block_info = imgur.unblock(username)
@@ -77,7 +77,7 @@ print(block_info)
 Returns the users favorited images, only accessible if you're logged in as the user.
 
 ```
-from imgur import Imgur
+from imgur_python import Imgur
 
 imgur = Imgur({'client_id': 'cf8c57ca8......'})
 page = 0
@@ -91,7 +91,7 @@ print(favorites)
 Return the images a user has submitted to the gallery.
 
 ```
-from imgur import Imgur
+from imgur_python import Imgur
 
 imgur = Imgur({'client_id': 'cf8c57ca8......'})
 page = 0
@@ -104,7 +104,7 @@ print(submissions)
 Get the list of available avatars for the current account
 
 ```
-from imgur import Imgur
+from imgur_python import Imgur
 
 imgur = Imgur({'client_id': 'cf8c57ca8......'})
 avatars = imgur.avatars()
@@ -116,7 +116,7 @@ print(avatars)
 Get the current account's avatar URL and avatar name.
 
 ```
-from imgur import Imgur
+from imgur_python import Imgur
 
 imgur = Imgur({'client_id': 'cf8c57ca8......'})
 avatar = imgur.avatar()
@@ -128,7 +128,7 @@ print(avatar)
 Returns the account settings.
 
 ```
-from imgur import Imgur
+from imgur_python import Imgur
 
 imgur = Imgur({'client_id': 'cf8c57ca8......'})
 settings = imgur.settings()
@@ -140,7 +140,7 @@ print(settings)
 Updates the account settings for a given user. It's the same method as settings, but if you pass the settings object, it will update the account data. All the parameters are optional.
 
 ```
-from imgur import Imgur
+from imgur_python import Imgur
 
 settings_data = {
     'bio': 'The biography of the user, is displayed in the gallery profile page',

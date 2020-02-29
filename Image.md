@@ -9,7 +9,7 @@
 Return all of the images associated with the account. You can page through the images by setting the page, this defaults to 0.
 
 ```
-from imgur import Imgur
+from imgur_python import Imgur
 
 username = 'someImgurUserName'
 page = 0
@@ -23,7 +23,7 @@ print(images)
 Get information about an image.
 
 ```
-from imgur import Imgur
+from imgur_python import Imgur
 
 image_id = 'someImgurImageId'
 imgur = Imgur({'client_id': 'cf8c57ca8......'})
@@ -45,7 +45,7 @@ Upload a new image or video.
 
 ```
 from os import path
-from imgur import Imgur
+from imgur_python import Imgur
 
 file = path.realpath('./images/untitled.png')
 title = 'Untitled'
@@ -63,7 +63,7 @@ print(response)
 Updates the title or description of an image.
 
 ```
-from imgur import Imgur
+from imgur_python import Imgur
 
 image_id = 'someImgurImageId'
 title = 'Untitled'
@@ -79,7 +79,7 @@ print(response)
 Deletes an image.
 
 ```
-from imgur import Imgur
+from imgur_python import Imgur
 
 image_id = 'someImgurImageId'
 

@@ -12,7 +12,7 @@
 Get all the albums associated with the account.
 
 ```
-from imgur import Imgur
+from imgur_python import Imgur
 
 username = 'someImgurUserName'
 page = 0
@@ -26,7 +26,7 @@ print(albums)
 Get additional information about an album.
 
 ```
-from imgur import Imgur
+from imgur_python import Imgur
 
 album_id = 'someImgurUserName'
 imgur = Imgur({'client_id': 'cf8c57ca8......'})
@@ -39,7 +39,7 @@ print(album)
 Get information about an image in an album.
 
 ```
-from imgur import Imgur
+from imgur_python import Imgur
 
 album_id = 'SomeAlbumHash'
 imgur = Imgur({'client_id': 'cf8c57ca8......'})
@@ -59,7 +59,7 @@ Create a new album. The privacy level of the album could be public, hidden or se
 | privacy     | optional | Sets the privacy level of the album. Values are : public, hidden or secret. |
 
 ```
-from imgur import Imgur
+from imgur_python import Imgur
 
 images = []
 title = 'Album title'
@@ -77,7 +77,7 @@ Update the information of an album. The privacy level of the album could be publ
 The update will replace all the previous images.
 
 ```
-from imgur import Imgur
+from imgur_python import Imgur
 
 album_id = 'SomeAlbumId'
 images = ['g38lQAb', 'flF3tuE', 'DZhTxTf', 'qmjQAHV']
@@ -95,7 +95,7 @@ print(response)
 Delete an album with a given deletehash.
 
 ```
-from imgur import Imgur
+from imgur_python import Imgur
 
 delete_hash = 'someAlbumDeleteHash'
 imgur = Imgur({'client_id': 'cf8c57ca8......'})
@@ -108,7 +108,7 @@ print(response)
 Adds the marked images to an album.
 
 ```
-from imgur import Imgur
+from imgur_python import Imgur
 
 album_id = 'SomeAlbumId'
 images = ['g38lQAb', 'flF3tuE', 'DZhTxTf', 'qmjQAHV']
@@ -123,7 +123,7 @@ print(response)
 Remove the marked images from an album.
 
 ```
-from imgur import Imgur
+from imgur_python import Imgur
 
 delete_hash = 'SomeAlbumDeleteHash'
 images = ['DZhTxTf', 'qmjQAHV']

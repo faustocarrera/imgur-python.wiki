@@ -10,7 +10,7 @@
 Return the comments the user has created
 
 ```
-from imgur import Imgur
+from imgur_python import Imgur
 
 username = 'someImgurUserName'
 imgur = Imgur({'client_id': 'cf8c57ca8......'})
@@ -23,7 +23,7 @@ print(comments)
 Get information about a specific comment.
 
 ```
-from imgur import Imgur
+from imgur_python import Imgur
 
 comment_id = 'someImgurCommentId'
 imgur = Imgur({'client_id': 'cf8c57ca8......'})
@@ -42,7 +42,7 @@ Creates a new comment, returns the ID of the comment. You could provide the ID o
 | parent_id | optional | The ID of the parent comment, this is an alternative method to create a reply. |
 
 ```
-from imgur import Imgur
+from imgur_python import Imgur
 
 image_id = 'someImgurAlbumId'
 comment = 'Some interesting comment about the post'
@@ -57,7 +57,7 @@ print(response)
 Delete a comment by the given id.
 
 ```
-from imgur import Imgur
+from imgur_python import Imgur
 
 comment_id = 'someImgurCommentId'
 imgur = Imgur({'client_id': 'cf8c57ca8......'})
@@ -70,7 +70,7 @@ print(response)
 Vote on a comment. The vote parameter can only be set as up, down or veto.
 
 ```
-from imgur import Imgur
+from imgur_python import Imgur
 
 comment_id = 'someImgurCommentId'
 imgur = Imgur({'client_id': 'cf8c57ca8......'})
@@ -91,7 +91,7 @@ Report a comment for being inappropriate.
 | 5     | Pornography                         |
 
 ```
-from imgur import Imgur
+from imgur_python import Imgur
 
 comment_id = 'someImgurCommentId'
 imgur = Imgur({'client_id': 'cf8c57ca8......'})

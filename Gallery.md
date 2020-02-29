@@ -8,7 +8,7 @@
 Gets a list of default tags.
 
 ```
-from imgur import Imgur
+from imgur_python import Imgur
 
 imgur = Imgur({'client_id': 'cf8c57ca8......'})
 tags = imgur.tags()
@@ -20,7 +20,7 @@ print(tags)
 Gets metadata about a tag.
 
 ```
-from imgur import Imgur
+from imgur_python import Imgur
 
 tag_name = 'someImgurTagName'
 
@@ -34,7 +34,7 @@ print(tag_info)
 Share an Album or Image to the Gallery.
 
 ```
-from imgur import Imgur
+from imgur_python import Imgur
 
 image_id = 'someImgurImageId'
 title = 'Some cat pictures'
@@ -51,7 +51,7 @@ print(response)
 Share an Album or Image to the Gallery.
 
 ```
-from imgur import Imgur
+from imgur_python import Imgur
 
 album_id = 'someImgurAlbumId'
 title = 'Some cat pictures'
@@ -68,7 +68,7 @@ print(response)
 Remove an image from the public gallery.
 
 ```
-from imgur import Imgur
+from imgur_python import Imgur
 
 gallery_id = 'someImgurGalleryHash'
 

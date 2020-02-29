@@ -7,7 +7,7 @@ To access a user's account, the user must first authorize your application so th
 
 ```
 import webbrowser
-from imgur import Imgur
+from imgur_python import Imgur
 
 imgur = Imgur({'client_id': 'cf8c57ca8......'})
 auth_url = imgur.authorize()
@@ -27,7 +27,7 @@ If a user has authorized their account but you no longer have a valid access_tok
 When your application receives a refresh token, it is important to store that refresh token for future use. If your application loses the refresh token, you will have to prompt the user for their login information again.
 
 ```
-from imgur import Imgur
+from imgur_python import Imgur
 
 imgur = Imgur({'client_id': 'cf8c57ca8......'})
 access_token = imgur.access_token()
