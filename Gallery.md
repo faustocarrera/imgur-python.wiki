@@ -10,8 +10,8 @@ Gets a list of default tags.
 ```
 from imgur_python import Imgur
 
-imgur = Imgur({'client_id': 'cf8c57ca8......'})
-tags = imgur.tags()
+imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
+tags = imgur_client.tags()
 print(tags)
 ```
 
@@ -24,8 +24,8 @@ from imgur_python import Imgur
 
 tag_name = 'someImgurTagName'
 
-imgur = Imgur({'client_id': 'cf8c57ca8......'})
-tag_info = imgur.tag_info(tag_name)
+imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
+tag_info = imgur_client.tag_info(tag_name)
 print(tag_info)
 ```
 
@@ -41,8 +41,8 @@ title = 'Some cat pictures'
 mature = 0
 tags = 'funny,cats'
 
-imgur = Imgur({'client_id': 'cf8c57ca8......'})
-response = imgur.gallery_image(image_id, title, mature, tags)
+imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
+response = imgur_client.gallery_image(image_id, title, mature, tags)
 print(response)
 ```
 
@@ -58,8 +58,8 @@ title = 'Some cat pictures'
 mature = 0
 tags = 'funny,cats'
 
-imgur = Imgur({'client_id': 'cf8c57ca8......'})
-response = imgur.gallery_album(album_id, title, mature, tags)
+imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
+response = imgur_client.gallery_album(album_id, title, mature, tags)
 print(response)
 ```
 
@@ -72,7 +72,7 @@ from imgur_python import Imgur
 
 gallery_id = 'someImgurGalleryHash'
 
-imgur = Imgur({'client_id': 'cf8c57ca8......'})
-response = imgur.gallery_remove(gallery_id)
+imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
+response = imgur_client.gallery_remove(gallery_id)
 print(response)
 ```

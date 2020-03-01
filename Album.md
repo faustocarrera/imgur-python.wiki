@@ -16,8 +16,8 @@ from imgur_python import Imgur
 
 username = 'someImgurUserName'
 page = 0
-imgur = Imgur({'client_id': 'cf8c57ca8......'})
-albums = imgur.albums(username, page)
+imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
+albums = imgur_client.albums(username, page)
 print(albums)
 ```
 
@@ -29,8 +29,8 @@ Get additional information about an album.
 from imgur_python import Imgur
 
 album_id = 'someImgurUserName'
-imgur = Imgur({'client_id': 'cf8c57ca8......'})
-album = imgur.album_get(album_id)
+imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
+album = imgur_client.album_get(album_id)
 print(album)
 ```
 
@@ -42,8 +42,8 @@ Get information about an image in an album.
 from imgur_python import Imgur
 
 album_id = 'SomeAlbumHash'
-imgur = Imgur({'client_id': 'cf8c57ca8......'})
-images = imgur.album_images(album_id)
+imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
+images = imgur_client.album_images(album_id)
 print(images)
 ```
 
@@ -66,8 +66,8 @@ title = 'Album title'
 description = 'Album description'
 privacy = 'hidden'
 
-imgur = Imgur({'client_id': 'cf8c57ca8......'})
-response = imgur.album_create(images, title, description, privacy)
+imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
+response = imgur_client.album_create(images, title, description, privacy)
 print(response)
 ```
 
@@ -85,8 +85,8 @@ title = 'Album edited title'
 description = 'Album edited description'
 privacy = 'hidden'
 
-imgur = Imgur({'client_id': 'cf8c57ca8......'})
-response = imgur.album_update(album_id, images, title, description, privacy)
+imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
+response = imgur_client.album_update(album_id, images, title, description, privacy)
 print(response)
 ```
 
@@ -98,8 +98,8 @@ Delete an album with a given deletehash.
 from imgur_python import Imgur
 
 delete_hash = 'someAlbumDeleteHash'
-imgur = Imgur({'client_id': 'cf8c57ca8......'})
-response = imgur.album_delete(delete_hash)
+imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
+response = imgur_client.album_delete(delete_hash)
 print(response)
 ```
 
@@ -113,8 +113,8 @@ from imgur_python import Imgur
 album_id = 'SomeAlbumId'
 images = ['g38lQAb', 'flF3tuE', 'DZhTxTf', 'qmjQAHV']
 
-imgur = Imgur({'client_id': 'cf8c57ca8......'})
-response = imgur.album_add(album_id, images)
+imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
+response = imgur_client.album_add(album_id, images)
 print(response)
 ```
 
@@ -128,7 +128,7 @@ from imgur_python import Imgur
 delete_hash = 'SomeAlbumDeleteHash'
 images = ['DZhTxTf', 'qmjQAHV']
 
-imgur = Imgur({'client_id': 'cf8c57ca8......'})
-response = imgur.album_remove(delete_hash, images)
+imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
+response = imgur_client.album_remove(delete_hash, images)
 print(response)
 ```

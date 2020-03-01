@@ -18,7 +18,7 @@ Request standard user information. If you need the username for the account that
 from imgur_python import Imgur
 
 username = 'someImgurUserName'
-imgur = Imgur({'client_id': 'cf8c57ca8......'})
+imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
 user_info = imgur.account_base(username)
 print(user_info)
 ```
@@ -31,7 +31,7 @@ Determine if the user making the request has blocked a username.
 from imgur_python import Imgur
 
 username = 'someImgurUserName'
-imgur = Imgur({'client_id': 'cf8c57ca8......'})
+imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
 block_info = imgur.block_status(username)
 print(block_info)
 ```
@@ -43,7 +43,7 @@ List all accounts being blocked.
 ```
 from imgur_python import Imgur
 
-imgur = Imgur({'client_id': 'cf8c57ca8......'})
+imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
 block_info = imgur.blocks()
 print(block_info)
 ```
@@ -55,7 +55,7 @@ Block a user
 ```
 from imgur_python import Imgur
 
-imgur = Imgur({'client_id': 'cf8c57ca8......'})
+imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
 block_info = imgur.block(username)
 print(block_info)
 ```
@@ -67,7 +67,7 @@ Unblock a user
 ```
 from imgur_python import Imgur
 
-imgur = Imgur({'client_id': 'cf8c57ca8......'})
+imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
 block_info = imgur.unblock(username)
 print(block_info)
 ```
@@ -79,7 +79,7 @@ Returns the users favorited images, only accessible if you're logged in as the u
 ```
 from imgur_python import Imgur
 
-imgur = Imgur({'client_id': 'cf8c57ca8......'})
+imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
 page = 0
 sort = 'newest'
 favorites = imgur.favorites(page, sort)
@@ -93,7 +93,7 @@ Return the images a user has submitted to the gallery.
 ```
 from imgur_python import Imgur
 
-imgur = Imgur({'client_id': 'cf8c57ca8......'})
+imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
 page = 0
 submissions = imgur.favorites(username, page)
 print(submissions)
@@ -106,7 +106,7 @@ Get the list of available avatars for the current account
 ```
 from imgur_python import Imgur
 
-imgur = Imgur({'client_id': 'cf8c57ca8......'})
+imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
 avatars = imgur.avatars()
 print(avatars)
 ```
@@ -118,7 +118,7 @@ Get the current account's avatar URL and avatar name.
 ```
 from imgur_python import Imgur
 
-imgur = Imgur({'client_id': 'cf8c57ca8......'})
+imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
 avatar = imgur.avatar()
 print(avatar)
 ```
@@ -130,7 +130,7 @@ Returns the account settings.
 ```
 from imgur_python import Imgur
 
-imgur = Imgur({'client_id': 'cf8c57ca8......'})
+imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
 settings = imgur.settings()
 print(settings)
 ```
@@ -153,7 +153,7 @@ settings_data = {
     'newsletter_subscribed': 'true or false - Toggle subscription to email newsletter'
 }
 
-imgur = Imgur({'client_id': 'cf8c57ca8......'})
+imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
 response = imgur.settings(settings_data)
 print(response)
 ```

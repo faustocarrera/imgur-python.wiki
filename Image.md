@@ -13,8 +13,8 @@ from imgur_python import Imgur
 
 username = 'someImgurUserName'
 page = 0
-imgur = Imgur({'client_id': 'cf8c57ca8......'})
-images = imgur.images(username, page)
+imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
+images = imgur_client.images(username, page)
 print(images)
 ```
 
@@ -26,8 +26,8 @@ Get information about an image.
 from imgur_python import Imgur
 
 image_id = 'someImgurImageId'
-imgur = Imgur({'client_id': 'cf8c57ca8......'})
-image = imgur.image(image_id)
+imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
+image = imgur_client.image(image_id)
 print(image)
 ```
 
@@ -53,8 +53,8 @@ description = 'Image description'
 album = None
 disable_audio = 0
 
-imgur = Imgur({'client_id': 'cf8c57ca8......'})
-response = imgur.image_upload(file, title, description, album, disable_audio)
+imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
+response = imgur_client.image_upload(file, title, description, album, disable_audio)
 print(response)
 ```
 
@@ -69,8 +69,8 @@ image_id = 'someImgurImageId'
 title = 'Untitled'
 description = 'Image description'
 
-imgur = Imgur({'client_id': 'cf8c57ca8......'})
-response = imgur.image_update(image_id, title, description)
+imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
+response = imgur_client.image_update(image_id, title, description)
 print(response)
 ```
 
@@ -83,7 +83,7 @@ from imgur_python import Imgur
 
 image_id = 'someImgurImageId'
 
-imgur = Imgur({'client_id': 'cf8c57ca8......'})
-response = imgur.image_delete(image_id)
+imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
+response = imgur_client.image_delete(image_id)
 print(response)
 ```

@@ -13,8 +13,8 @@ Return the comments the user has created
 from imgur_python import Imgur
 
 username = 'someImgurUserName'
-imgur = Imgur({'client_id': 'cf8c57ca8......'})
-comments = imgur.comments(username)
+imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
+comments = imgur_client.comments(username)
 print(comments)
 ```
 
@@ -26,8 +26,8 @@ Get information about a specific comment.
 from imgur_python import Imgur
 
 comment_id = 'someImgurCommentId'
-imgur = Imgur({'client_id': 'cf8c57ca8......'})
-comment = imgur.comment_get(comment_id)
+imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
+comment = imgur_client.comment_get(comment_id)
 print(comment)
 ```
 
@@ -47,8 +47,8 @@ from imgur_python import Imgur
 image_id = 'someImgurAlbumId'
 comment = 'Some interesting comment about the post'
 parent_id = None
-imgur = Imgur({'client_id': 'cf8c57ca8......'})
-response = imgur.comment_post(image_id, comment, parent_id)
+imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
+response = imgur_client.comment_post(image_id, comment, parent_id)
 print(response)
 ```
 
@@ -60,8 +60,8 @@ Delete a comment by the given id.
 from imgur_python import Imgur
 
 comment_id = 'someImgurCommentId'
-imgur = Imgur({'client_id': 'cf8c57ca8......'})
-response = imgur.comment_delete(comment_id)
+imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
+response = imgur_client.comment_delete(comment_id)
 print(response)
 ```
 
@@ -73,8 +73,8 @@ Vote on a comment. The vote parameter can only be set as up, down or veto.
 from imgur_python import Imgur
 
 comment_id = 'someImgurCommentId'
-imgur = Imgur({'client_id': 'cf8c57ca8......'})
-response = imgur.comment_vote(comment_id, 'up')
+imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
+response = imgur_client.comment_vote(comment_id, 'up')
 print(response)
 ```
 
@@ -94,7 +94,7 @@ Report a comment for being inappropriate.
 from imgur_python import Imgur
 
 comment_id = 'someImgurCommentId'
-imgur = Imgur({'client_id': 'cf8c57ca8......'})
-response = imgur.comment_report(comment_id, 2)
+imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
+response = imgur_client.comment_report(comment_id, 2)
 print(response)
 ```

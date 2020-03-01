@@ -9,8 +9,8 @@ To access a user's account, the user must first authorize your application so th
 import webbrowser
 from imgur_python import Imgur
 
-imgur = Imgur({'client_id': 'cf8c57ca8......'})
-auth_url = imgur.authorize()
+imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
+auth_url = imgur_client.authorize()
 webbrowser.open(auth_url)
 ```
 
@@ -29,7 +29,7 @@ When your application receives a refresh token, it is important to store that re
 ```
 from imgur_python import Imgur
 
-imgur = Imgur({'client_id': 'cf8c57ca8......'})
-access_token = imgur.access_token()
+imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
+access_token = imgur_client.access_token()
 print(access_token)
 ```
