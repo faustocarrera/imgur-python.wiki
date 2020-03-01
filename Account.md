@@ -19,7 +19,7 @@ from imgur_python import Imgur
 
 username = 'someImgurUserName'
 imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
-user_info = imgur.account_base(username)
+user_info = imgur_client.account_base(username)
 print(user_info)
 ```
 
@@ -32,7 +32,7 @@ from imgur_python import Imgur
 
 username = 'someImgurUserName'
 imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
-block_info = imgur.block_status(username)
+block_info = imgur_client.block_status(username)
 print(block_info)
 ```
 
@@ -44,7 +44,7 @@ List all accounts being blocked.
 from imgur_python import Imgur
 
 imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
-block_info = imgur.blocks()
+block_info = imgur_client.blocks()
 print(block_info)
 ```
 
@@ -56,7 +56,7 @@ Block a user
 from imgur_python import Imgur
 
 imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
-block_info = imgur.block(username)
+block_info = imgur_client.block(username)
 print(block_info)
 ```
 
@@ -68,7 +68,7 @@ Unblock a user
 from imgur_python import Imgur
 
 imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
-block_info = imgur.unblock(username)
+block_info = imgur_client.unblock(username)
 print(block_info)
 ```
 
@@ -82,7 +82,7 @@ from imgur_python import Imgur
 imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
 page = 0
 sort = 'newest'
-favorites = imgur.favorites(page, sort)
+favorites = imgur_client.favorites(page, sort)
 print(favorites)
 ```
 
@@ -95,7 +95,7 @@ from imgur_python import Imgur
 
 imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
 page = 0
-submissions = imgur.favorites(username, page)
+submissions = imgur_client.favorites(username, page)
 print(submissions)
 ```
 
@@ -107,7 +107,7 @@ Get the list of available avatars for the current account
 from imgur_python import Imgur
 
 imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
-avatars = imgur.avatars()
+avatars = imgur_client.avatars()
 print(avatars)
 ```
 
@@ -119,7 +119,7 @@ Get the current account's avatar URL and avatar name.
 from imgur_python import Imgur
 
 imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
-avatar = imgur.avatar()
+avatar = imgur_client.avatar()
 print(avatar)
 ```
 
@@ -131,7 +131,7 @@ Returns the account settings.
 from imgur_python import Imgur
 
 imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
-settings = imgur.settings()
+settings = imgur_client.settings()
 print(settings)
 ```
 
@@ -154,6 +154,6 @@ settings_data = {
 }
 
 imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
-response = imgur.settings(settings_data)
+response = imgur_client.settings(settings_data)
 print(response)
 ```
