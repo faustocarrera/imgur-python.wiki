@@ -157,3 +157,19 @@ imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
 response = imgur_client.settings(settings_data)
 print(response)
 ```
+## Account gallery profile
+
+Returns the totals for the gallery profile.
+
+```
+from imgur_python import Imgur
+
+username = 'someImgurUserName'
+imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
+gallery_profile = imgur_client.gallery_profile(username)
+print(gallery_profile)
+```
+
+## Follow tag
+
+## Unfollow tag

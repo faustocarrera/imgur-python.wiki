@@ -27,8 +27,8 @@ More info about the API usage [https://apidocs.imgur.com/?version=latest#intro](
     - Unblock
     - Favorites
     - Submissions
-    - Available Avatars (Authed)
-    - Avatar (Authed)
+    - Available Avatars
+    - Avatar
     - Settings
     - Change Account Settings
 * [Comment](Comment)
@@ -39,20 +39,20 @@ More info about the API usage [https://apidocs.imgur.com/?version=latest#intro](
     - Vote
     - Report
 * [Album](Album)
-	- Albums (Authed)
+	- Albums
     - Album
     - Album Images
-    - Album Creation (Authed)
-    - Update Album (Authed)
-    - Album Deletion (Authed)
-    - Add Images to an Album (Authed)
-    - Remove Images from an Album (Authed)
+    - Album Creation
+    - Update Album
+    - Album Deletion
+    - Add Images to an Album
+    - Remove Images from an Album
 * [Image](Image)
     - Images
     - Image
     - Image Upload
-    - Image Deletion (Authed)
-    - Update Image Information (Authed)
+    - Image Deletion
+    - Update Image Information
 * [Gallery](Gallery)
 	- Gallery Tags
 	- Gallery Tag Info 
