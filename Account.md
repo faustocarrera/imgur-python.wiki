@@ -172,4 +172,26 @@ print(gallery_profile)
 
 ## Follow tag
 
+Follows the __tagName__ specified for the currently logged in user.
+
+```
+from imgur_python import Imgur
+
+tag_name = 'someImgurTagName'
+imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
+result = imgur_client.follow_tag(tag_name)
+print(result)
+```
+
 ## Unfollow tag
+
+Unfollows the __tagName__ specified for the currently logged in user.
+
+```
+from imgur_python import Imgur
+
+tag_name = 'someImgurTagName'
+imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
+result = imgur_client.unfollow_tag(tag_name)
+print(result)
+```
