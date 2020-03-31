@@ -137,7 +137,7 @@ print(response)
 
 ## Reply
 
-Create a reply for the given comment
+Create a reply for the given comment.
 
 ```
 from imgur_python import Imgur
