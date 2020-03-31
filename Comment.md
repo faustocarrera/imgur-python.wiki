@@ -6,6 +6,7 @@
 * [Comment report](#comment-report)
 * [Comment IDs](#comment-ids)
 * [Replies](#replies)
+* [Reply](#reply)
 
 # Comments
 
@@ -123,18 +124,28 @@ print(response)
 
 ## Replies
 
-Returns all of the reply notifications for the user.
-
-| Value | Description                                           |
-|-------|-------------------------------------------------------|
-| new   | false for all notifications, true for only non-viewed |
+Get the comment with all of the replies for the comment.
 
 ```
 from imgur_python import Imgur
 
-username = 'someImgurUserName'
-new = True
+comment_id = 'someImgurCommentId'
 imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
-response = imgur_client.replies(username, new)
+response = imgur_client.replies(comment_id)
+print(response)
+```
+
+## Reply
+
+Create a reply for the given comment
+
+```
+from imgur_python import Imgur
+
+comment_id = 'someImgurCommentId'
+image_id = 'someImgurImageId'
+comment = 'This is a comment'
+imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
+response = imgur_client.replies(comment_id)
 print(response)
 ```

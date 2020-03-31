@@ -43,6 +43,7 @@ More info about the API usage [https://apidocs.imgur.com/?version=latest#intro](
     - Report
     - Comment IDs
     - Replies
+    - Reply
 * [Album](Album)
 	- Albums
     - Album
