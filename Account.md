@@ -9,6 +9,9 @@
 * [Avatar](#avatar)
 * [Settings](#settings)
 * [Save settings](#save-settings)
+* [Account Gallery Profile](#account-gallery-profile)
+* [Follow Tag](#follow-tag)
+* [Unfollow tag](#unfollow-tag)
 
 ## Account base
 

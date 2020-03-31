@@ -4,6 +4,8 @@
 * [Comment deletion](#comment-deletion)
 * [Comment vote](#comment-vote)
 * [Comment report](#comment-report)
+* [Comment IDs](#comment-ids)
+* [Replies](#replies)
 
 # Comments
 
@@ -96,5 +98,43 @@ from imgur_python import Imgur
 comment_id = 'someImgurCommentId'
 imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
 response = imgur_client.comment_report(comment_id, 2)
+print(response)
+```
+
+## Comment IDs
+
+Return an array of all of the comment IDs.
+
+| Value | Description                     |
+|-------|---------------------------------|
+| sort  | best, worst, oldest, or newest  |
+| page  | page number (50 items per page) |
+
+```
+from imgur_python import Imgur
+
+username = 'someImgurUserName'
+sort = 'newest'
+page = 0
+imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
+response = imgur_client.comment_ids(username, sort, page)
+print(response)
+```
+
+## Replies
+
+Returns all of the reply notifications for the user.
+
+| Value | Description                                           |
+|-------|-------------------------------------------------------|
+| new   | false for all notifications, true for only non-viewed |
+
+```
+from imgur_python import Imgur
+
+username = 'someImgurUserName'
+new = True
+imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
+response = imgur_client.replies(username, new)
 print(response)
 ```

@@ -31,6 +31,9 @@ More info about the API usage [https://apidocs.imgur.com/?version=latest#intro](
     - Avatar
     - Settings
     - Change Account Settings
+    - Account Gallery Profile
+    - Follow Tag
+    - Unfollow tag
 * [Comment](Comment)
     - Comments
     - Comment
@@ -38,6 +41,8 @@ More info about the API usage [https://apidocs.imgur.com/?version=latest#intro](
     - Comment Deletion
     - Vote
     - Report
+    - Comment IDs
+    - Replies
 * [Album](Album)
 	- Albums
     - Album
