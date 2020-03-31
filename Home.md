@@ -34,16 +34,16 @@ More info about the API usage [https://apidocs.imgur.com/?version=latest#intro](
     - Account Gallery Profile
     - Follow Tag
     - Unfollow tag
+    - Notifications
 * [Comment](Comment)
     - Comments
     - Comment
-    - Comment Creation
+    - Comment/Reply Creation
     - Comment Deletion
     - Vote
     - Report
     - Comment IDs
     - Replies
-    - Reply
 * [Album](Album)
 	- Albums
     - Album

@@ -6,7 +6,6 @@
 * [Comment report](#comment-report)
 * [Comment IDs](#comment-ids)
 * [Replies](#replies)
-* [Reply](#reply)
 
 # Comments
 
@@ -115,10 +114,10 @@ Return an array of all of the comment IDs.
 from imgur_python import Imgur
 
 username = 'someImgurUserName'
-sort = 'newest'
 page = 0
+sort = 'newest'
 imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
-response = imgur_client.comment_ids(username, sort, page)
+response = imgur_client.comment_ids(username, page, sort)
 print(response)
 ```
 
@@ -131,21 +130,6 @@ from imgur_python import Imgur
 
 comment_id = 'someImgurCommentId'
 imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
-response = imgur_client.replies(comment_id)
-print(response)
-```
-
-## Reply
-
-Create a reply for the given comment.
-
-```
-from imgur_python import Imgur
-
-image_id = 'someImgurImageId'
-comment_id = 'someImgurCommentId'
-comment = 'This is a comment'
-imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
-response = imgur_client.replies(image_id, comment_id, comment)
+response = imgur_client.comment_replies(comment_id)
 print(response)
 ```

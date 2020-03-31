@@ -12,6 +12,7 @@
 * [Account Gallery Profile](#account-gallery-profile)
 * [Follow Tag](#follow-tag)
 * [Unfollow tag](#unfollow-tag)
+* [Notifications](#notifications)
 
 ## Account base
 
@@ -196,5 +197,22 @@ from imgur_python import Imgur
 tag_name = 'someImgurTagName'
 imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
 result = imgur_client.unfollow_tag(tag_name)
+print(result)
+```
+
+## Notifications
+
+Returns all of the reply notifications for the user.
+
+| Value | Description                                                       |
+|-------|-------------------------------------------------------------------|
+| new   | alse for all notifications, true for only non-viewed notification |
+
+```
+from imgur_python import Imgur
+
+new = False
+imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
+result = imgur_client.notifications(new)
 print(result)
 ```
