@@ -142,10 +142,10 @@ Create a reply for the given comment
 ```
 from imgur_python import Imgur
 
-comment_id = 'someImgurCommentId'
 image_id = 'someImgurImageId'
+comment_id = 'someImgurCommentId'
 comment = 'This is a comment'
 imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
-response = imgur_client.replies(comment_id)
+response = imgur_client.replies(image_id, comment_id, comment)
 print(response)
 ```
