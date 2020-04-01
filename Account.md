@@ -83,9 +83,9 @@ Returns the users favorited images, only accessible if you're logged in as the u
 ```
 from imgur_python import Imgur
 
-imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
 page = 0
 sort = 'newest'
+imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
 favorites = imgur_client.favorites(page, sort)
 print(favorites)
 ```
@@ -97,9 +97,10 @@ Return the images a user has submitted to the gallery.
 ```
 from imgur_python import Imgur
 
-imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
+username = 'someImgurUserName'
 page = 0
-submissions = imgur_client.favorites(username, page)
+imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
+submissions = imgur_client.submissions(username, page)
 print(submissions)
 ```
 

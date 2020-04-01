@@ -11,10 +11,9 @@ Return all of the images associated with the account. You can page through the i
 ```
 from imgur_python import Imgur
 
-username = 'someImgurUserName'
 page = 0
 imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
-images = imgur_client.images(username, page)
+images = imgur_client.images(page)
 print(images)
 ```
 

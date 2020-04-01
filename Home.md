@@ -53,6 +53,8 @@ More info about the API usage [https://apidocs.imgur.com/?version=latest#intro](
     - Album Deletion
     - Add Images to an Album
     - Remove Images from an Album
+    - Album IDs
+    - Favorite Album
 * [Image](Image)
     - Images
     - Image

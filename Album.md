@@ -6,6 +6,8 @@
 * [Album Delete](#album-delete)
 * [Add images](#add-images)
 * [Remove images](#remove-images)
+* [Album IDs](#album-ids)
+* [Favorite Album](#favorite-album)
 
 ## Albums
 
@@ -14,10 +16,9 @@ Get all the albums associated with the account.
 ```
 from imgur_python import Imgur
 
-username = 'someImgurUserName'
 page = 0
 imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
-albums = imgur_client.albums(username, page)
+albums = imgur_client.albums(page)
 print(albums)
 ```
 
@@ -28,7 +29,7 @@ Get additional information about an album.
 ```
 from imgur_python import Imgur
 
-album_id = 'someImgurUserName'
+album_id = 'SomeAlbumHash'
 imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
 album = imgur_client.album_get(album_id)
 print(album)
@@ -131,4 +132,30 @@ images = ['DZhTxTf', 'qmjQAHV']
 imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
 response = imgur_client.album_remove(delete_hash, images)
 print(response)
+```
+
+## Album IDs
+
+Return an array of all of the album IDs (hashes).
+
+```
+from imgur_python import Imgur
+
+page = 0
+imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
+result = imgur_client.album_ids(page)
+print(result)
+```
+
+## Favorite Album
+
+Favorite an album with a given ID.
+
+```
+from imgur_python import Imgur
+
+album = 'SomeAlbumHash'
+imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
+result = imgur_client.album_fav(album)
+print(result)
 ```

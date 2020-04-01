@@ -14,9 +14,9 @@ Return the comments the user has created
 ```
 from imgur_python import Imgur
 
-username = 'someImgurUserName'
+page = 0
 imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
-comments = imgur_client.comments(username)
+comments = imgur_client.comments(page)
 print(comments)
 ```
 
@@ -113,11 +113,10 @@ Return an array of all of the comment IDs.
 ```
 from imgur_python import Imgur
 
-username = 'someImgurUserName'
 page = 0
 sort = 'newest'
 imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
-response = imgur_client.comment_ids(username, page, sort)
+response = imgur_client.comment_ids(page, sort)
 print(response)
 ```
 
