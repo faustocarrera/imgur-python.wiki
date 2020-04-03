@@ -3,6 +3,8 @@
 * [Image upload](#image-upload)
 * [Image update](#image-update)
 * [Image delete](#image-delete)
+* [Image IDs](#image-ids)
+* [Favorite an Image](#favorite-an-image)
 
 ## Images
 
@@ -84,5 +86,33 @@ image_id = 'someImgurImageId'
 
 imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
 response = imgur_client.image_delete(image_id)
+print(response)
+```
+
+## Image IDs
+
+Returns an array of Image IDs that are associated with the account.
+
+```
+from imgur_python import Imgur
+
+page = 0
+
+imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
+response = imgur_client.image_ids(page)
+print(response)
+```
+
+## Favorite an Image
+
+Favorite an image with the given ID.
+
+```
+from imgur_python import Imgur
+
+image_id = 'someImgurImageId'
+
+imgur_client = Imgur({'client_id': 'cf8c57ca8......'})
+response = imgur_client.image_fav(image_id)
 print(response)
 ```

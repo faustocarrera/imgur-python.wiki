@@ -61,6 +61,8 @@ More info about the API usage [https://apidocs.imgur.com/?version=latest#intro](
     - Image Upload
     - Image Deletion
     - Update Image Information
+    - Image IDs
+    - Favorite an Image
 * [Gallery](Gallery)
 	- Gallery Tags
 	- Gallery Tag Info 
